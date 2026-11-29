@@ -1,0 +1,33 @@
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Secrets & local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Webcam recordings & media exports
+recordings/
+*.mov
+*.mp4
+
+# TouchDesigner backups, crash saves & temporary files
+Backup/
+*.toe.dir/
+CrashAutoSave.*
+*.tmp
+*.bak
+
+# External MediaPipe dependency (installed separately per README)
+toxes/
